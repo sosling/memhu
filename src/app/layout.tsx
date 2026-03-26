@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import { ThemeProvider } from "next-themes";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 import "./globals.css";
 
 import { Navbar } from "@/components/Navbar";
@@ -29,6 +30,7 @@ export default function RootLayout({
           <Footer />
           <PopupWidget />
         </ThemeProvider>
+        <SpeedInsights />
       </body>
     </html>
   );
